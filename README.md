@@ -26,17 +26,20 @@ Repository: https://github.com/mohamedsalehamin/electro-landing
 Configured site address: https://mohamedsalehamin.github.io/electro-landing/
 
 - `main` contains the source and original assets.
-- `gh-pages` contains the generated static website, including `.nojekyll`.
-- **Settings → Pages** is configured to deploy from the `gh-pages` branch, at `/`.
-- The custom `Deploy Electro landing page` workflow is disabled in the repository. GitHub's branch-publishing service handles publication.
+- `gh-pages` contains a generated static snapshot, including `.nojekyll`.
+- **Settings → Pages** is configured to use GitHub Actions.
+- `Deploy Electro from local runner` is a manual workflow for a macOS ARM64 runner labeled `electro-pages`. It accepts dispatches by the repository owner on `main` only and builds, checks, packages, and deploys in a single job.
+- The original hosted-runner workflow, `Deploy Electro landing page`, remains disabled to prevent competing deployments.
 
-To update the site, edit source on `main`, run `npm test`, and commit the source changes. Copy the contents of `dist/` to a separate checkout of `gh-pages`, including `.nojekyll`, then commit and push that branch. Do not overwrite its `.git` directory. Pushing source changes alone does not update the published site in this mode.
+To update the site, edit source on `main`, run `npm test`, and commit and push the changes. Register a temporary ephemeral macOS ARM64 runner for this repository with the label `electro-pages`, start it, then run `gh workflow run pages-local.yml --repo mohamedsalehamin/electro-landing --ref main`. Keep the runner online until the job completes. An ephemeral runner unregisters after one job. Pushing source changes alone does not deploy the site in this mode.
+
+Local execution still depends on GitHub accepting and scheduling the workflow. An online runner cannot bypass account restrictions or a GitHub scheduling incident.
 
 The final site URL is already set in `site.config.mjs`, so builds include canonical URLs, the social preview image URL, and `sitemap.xml`.
 
 All page and asset paths are relative, so user sites and project subdirectories both work. The root page is Arabic; `/ar/` and `/en/` are the explicit language routes. Guides live at `/ar/guide/` and `/en/guide/`.
 
-The optional custom workflow remains available if you later switch the Pages publishing source to GitHub Actions and re-enable it. See [GitHub's publishing-source documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+The original hosted-runner workflow remains available if you later re-enable it. See [GitHub's publishing-source documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 
 ## Public destinations
 
