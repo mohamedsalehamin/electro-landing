@@ -1,0 +1,23 @@
+﻿File,Component path,Component key,Arabic name,English name
+components/01-enhanced-slider.webp,home.enhanced-slider,186b3f4f-25cf-4d3c-abca-cef7eed6f0ab,صور متحركة (محسنة),Enhances Animated Images
+components/02-photos-slider-with-text.webp,home.photos-slider-with-text,7b65ae0b-e4d0-49d0-b723-7bf3547d5deb,صور متحركة مع نصوص,Animated Images with Text
+components/03-main-links.webp,home.main-links,2b1b130b-5b37-422a-9683-e0fd367460c0,روابط سريعة,Quick Links
+components/04-featured-products.webp,home.featured-products,6a73e723-1357-43a3-ac70-de94a15280ef,منتجات مميزة,Featured products
+components/05-featured-products-special-offer.webp,home.featured-products-special-offer,5534e3c8-4c3c-480c-b547-d2f74d50f39e,عرض خاص + منتجات,Special offer + products
+components/06-featured-products-special-product.webp,home.featured-products-special-product,88cd8243-20fb-43df-be65-6a8bee601ea8,منتج مميز + منتجات,Featured product + products
+components/07-slider-products-with-header.webp,home.slider-products-with-header,9a758d20-2ce4-4782-91fe-c04466464588,منتجات متحركة مع خلفية,Animated products with a background
+components/08-enhanced-square-banners.webp,home.enhanced-square-banners,b89edc4a-ce0b-468f-8323-2da48147bb32,صور مربعة (محسنة),Enhanced square images
+components/09-brands.webp,home.brands,25f6cf26-a53f-4954-9b32-739b311b32c7,الماركات التجارية,Brands
+components/10-custom-testimonials.webp,home.custom-testimonials,541cc423-90c7-4230-8a33-a0342cfde4ad,آراء عملاء مخصصة,Custom testimonials
+components/11-blog.webp,home.blog,f3372a16-2ec0-4345-b03f-867f443f628e,المدونة,Blog
+components/12-categories-bento.webp,home.categories-bento,6b84f771-2135-4956-85da-b099ae5a6cd1,تسوق حسب الفئة,Shop by category (bento)
+components/13-shop-by-product.webp,home.shop-by-product,6ec246c2-50a7-4af4-8aa3-0cafbe1808fa,تسوّق حسب المنتج,Shop by Product
+components/14-before-after.webp,home.before-after,8b93e7cd-5e0f-4a2c-8f6c-2c65e65e4d3f,قبل وبعد,Before & After
+components/15-promotion-bar.webp,home.promotion-bar,404720f9-b85a-4b39-989a-b315bf7be8d6,شريط العروض,Promotion Bar
+components/16-category-with-products.webp,home.category-with-products,a38b9653-4d24-4d6e-9361-3cbcc657ccf0,فئة مع منتجات,Category with Products
+components/17-brands-categories.webp,home.brands-categories,45e2e046-7400-450d-ace8-a71d2fa1c307,الماركات والفئات,Brands & Categories
+components/18-article.webp,home.article,aeb67b9f-c46f-42ea-be99-c98b195c6693,مقال,Article
+components/19-article-grid.webp,home.article-grid,a25de49b-8156-47e0-bd9b-71fcc37c7cab,شبكة المقالات,Article Grid
+components/20-youtube.webp,home.youtube,6c5bd583-4ebe-486f-bf8e-d204db0764ce,فيديو يوتيوب,YouTube video
+components/21-faq.webp,home.faq,754cd3d9-6e98-453a-a422-f545ff9ad65a,الأسئلة الشائعة,FAQ
+components/22-branches.webp,home.branches,76cf95b1-5d02-48c6-ab36-9fa30c96d946,الفروع,Branches

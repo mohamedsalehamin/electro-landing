@@ -1,0 +1,134 @@
+[
+  {
+    "file": "01-enhanced-slider.webp",
+    "ar": "صور متحركة (محسنة)",
+    "en": "Enhanced image slider",
+    "group": 2
+  },
+  {
+    "file": "02-photos-slider-with-text.webp",
+    "ar": "صور متحركة مع نصوص",
+    "en": "Animated Images with Text",
+    "group": 2
+  },
+  {
+    "file": "03-main-links.webp",
+    "ar": "روابط سريعة",
+    "en": "Quick Links",
+    "group": 1
+  },
+  {
+    "file": "04-featured-products.webp",
+    "ar": "منتجات مميزة",
+    "en": "Featured products",
+    "group": 1
+  },
+  {
+    "file": "05-featured-products-special-offer.webp",
+    "ar": "عرض خاص + منتجات",
+    "en": "Special offer + products",
+    "group": 1
+  },
+  {
+    "file": "06-featured-products-special-product.webp",
+    "ar": "منتج مميز + منتجات",
+    "en": "Featured product + products",
+    "group": 1
+  },
+  {
+    "file": "07-slider-products-with-header.webp",
+    "ar": "منتجات متحركة مع خلفية",
+    "en": "Animated products with a background",
+    "group": 1
+  },
+  {
+    "file": "08-enhanced-square-banners.webp",
+    "ar": "صور مربعة (محسنة)",
+    "en": "Enhanced square images",
+    "group": 2
+  },
+  {
+    "file": "09-brands.webp",
+    "ar": "الماركات التجارية",
+    "en": "Brands",
+    "group": 1
+  },
+  {
+    "file": "10-custom-testimonials.webp",
+    "ar": "آراء عملاء مخصصة",
+    "en": "Custom testimonials",
+    "group": 3
+  },
+  {
+    "file": "11-blog.webp",
+    "ar": "المدونة",
+    "en": "Blog",
+    "group": 3
+  },
+  {
+    "file": "12-categories-bento.webp",
+    "ar": "تسوق حسب الفئة",
+    "en": "Shop by category (bento)",
+    "group": 1
+  },
+  {
+    "file": "13-shop-by-product.webp",
+    "ar": "تسوّق حسب المنتج",
+    "en": "Shop by Product",
+    "group": 1
+  },
+  {
+    "file": "14-before-after.webp",
+    "ar": "قبل وبعد",
+    "en": "Before & After",
+    "group": 2
+  },
+  {
+    "file": "15-promotion-bar.webp",
+    "ar": "شريط العروض",
+    "en": "Promotion Bar",
+    "group": 2
+  },
+  {
+    "file": "16-category-with-products.webp",
+    "ar": "فئة مع منتجات",
+    "en": "Category with Products",
+    "group": 1
+  },
+  {
+    "file": "17-brands-categories.webp",
+    "ar": "الماركات والفئات",
+    "en": "Brands & Categories",
+    "group": 1
+  },
+  {
+    "file": "18-article.webp",
+    "ar": "مقال",
+    "en": "Article",
+    "group": 3
+  },
+  {
+    "file": "19-article-grid.webp",
+    "ar": "شبكة المقالات",
+    "en": "Article Grid",
+    "group": 3
+  },
+  {
+    "file": "20-youtube.webp",
+    "ar": "فيديو يوتيوب",
+    "en": "YouTube video",
+    "group": 3
+  },
+  {
+    "file": "21-faq.webp",
+    "ar": "الأسئلة الشائعة",
+    "en": "FAQ",
+    "group": 3
+  },
+  {
+    "file": "22-branches.webp",
+    "ar": "الفروع",
+    "en": "Branches",
+    "group": 3
+  }
+]
